@@ -10,10 +10,13 @@ Thus you no longer have to remember the number, we can easily access the resourc
 
 When you hit that request, your query is first sent to:
 
-**DNS recursor:** Think of it as a librarian who knows where a certain book could be found in the library.
+**DNS recursor:** The DNS recursor acts as a middleman for your DNS requests. It either returns the requested record from cached data (if available). Else if first sends the request to the root name server, then forwards it to the TLD server and then to the Authoritative Name server, then finally returns the response to the client.
 
-**Root name server:**
+**Root name server:** It points the recursive resolver to the specific TLD server as per the domain of the query.
+There are 13 main root name servers, maintained by a non-profit organization named: ICANN
 
-**TLD server:**
+**TLD server:** This contains information for all the domain names sharing a specific extension eg: org, nic, com etc. This further responds to the recursive resolver with the specific authoritative server to be queried for that domain.
 
-**Authoritative name server:**
+**Authoritative name server:** Last stop for the DNS query, it usually contains information specific to the domain name it serves.
+
+TADA, you now have the IP address for the domain name you searched for, quite a lot of queries!!!
