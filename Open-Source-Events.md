@@ -10,3 +10,6 @@
 * * [FOSSASIA Summit](https://eventyay.com/e/7cfe0771) 
     >  13-15 April, Online and In-Person Event at Lifelong Learning Institute Singapore
 
+* Open Source India
+
+
