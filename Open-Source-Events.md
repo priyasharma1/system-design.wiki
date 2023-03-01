@@ -1,5 +1,10 @@
-### ApacheCon 
-### FOSSDEM
+### [ApacheCon](http://www.apachecon.com/)
+> The Official Global Conference Series of The Apache Software Foundation.
+
+### [FOSDEM](https://fosdem.org/)
+> FOSDEM is a free event for software developers to meet, share ideas, and collaborate. Every year, thousands of developers of free and open-source software from all over the world gather at the event in Brussels. You don't need to register. Just turn up and join in!
+
+4-5 Feb 2023
 ### [FOSS Backstage](https://23.foss-backstage.de/)
 > March 13-14, 2023, live in Berlin & Online
 > two days of exciting talks, workshops, and panels with the most relevant experts from the Free and open Source Software world
@@ -16,6 +21,11 @@
 Thursday, March 23, 2023
 Downtown Charlotte, NC
 
-### Open Source India
+### [Open Source India](https://www.opensourceindia.in/)
+> Open Source India (OSI) is an attempt by the team at Open Source For You magazine in partnership with India’s Open Source community and industry—to bring various stakeholders under one roof.
+
+Date: 12-13 October 2023
+
+Venue: NIMHANS Convention Center, Bengaluru
 
 
