@@ -18,8 +18,19 @@
 ### [Open Source 101](https://opensource101.com/)
 > A one-day in-person conference covering the processes and tools foundational to open source, open tech, and the open web.
 
-Thursday, March 23, 2023
-Downtown Charlotte, NC
+Date: Thursday, March 23, 2023
+
+Venue: Downtown Charlotte, NC
+
+### [Open Source Summit](https://events.linuxfoundation.org/open-source-summit-north-america/)
+> Open Source Summit is the premier event for open source developers, technologists, and community leaders to collaborate, share information, solve problems, and gain knowledge, furthering open source innovation and ensuring a sustainable open source ecosystem. It is the gathering place for open-source code and community contributors.
+
+> Open Source Summit is a conference umbrella, composed of a collection of events covering the most important technologies, topics, and issues affecting open source today by The Linux foundation.
+
+Date: MAY 10 – 12, 2023
+
+Venue: VANCOUVER, CANADA
+
 
 ### [Open Source India](https://www.opensourceindia.in/)
 > Open Source India (OSI) is an attempt by the team at Open Source For You magazine in partnership with India’s Open Source community and industry—to bring various stakeholders under one roof.
