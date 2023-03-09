@@ -1,5 +1,8 @@
-### [ApacheCon](http://www.apachecon.com/)
+### [ApacheCon](http://www.apachecon.com/) now Community Over Code
 > The Official Global Conference Series of The Apache Software Foundation.
+
+Date: October 7-10, 2023
+Venue: Halifax, Nova Scotia
 
 ### [FOSDEM](https://fosdem.org/)
 > FOSDEM is a free event for software developers to meet, share ideas, and collaborate. Every year, thousands of developers of free and open-source software from all over the world gather at the event in Brussels. You don't need to register. Just turn up and join in!
@@ -7,7 +10,7 @@
 4-5 Feb 2023
 ### [FOSS Backstage](https://23.foss-backstage.de/)
 > March 13-14, 2023, live in Berlin & Online
-> two days of exciting talks, workshops, and panels with the most relevant experts from the Free and open Source Software world
+> two days of exciting talks, workshops, and panels with the most relevant experts from the Free and Open Source Software world
 ### [FOSSASIA](https://fossasia.org/)
 > Technologies and ICT FOSSASIA Organizing training programs and coding events for thousands of developers, engineers, and designers every year FOSSASIA
 > Developing Free and Open Source Software and Hardware and cooperating with the most forward-thinking Open Tech innovators and companies of the planet FOSSASIA.
