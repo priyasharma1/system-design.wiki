@@ -39,4 +39,13 @@ Date: 12-13 October 2023
 
 Venue: NIMHANS Convention Center, Bengaluru
 
+### [Free and Open Source Software Conference](https://10times.com/froscon)
+> Every year in August the computer science department of the University of Applied Sciences Bonn-Rhein-Sieg, supported by FrOSCon e.V., will organize an exciting program with talks and workshops for visitors of all ages.: 
+
+Date : 05 - 06 Aug 2023
+
+Venue : Bonn-Rhein-Sieg University of Applied Sciences / Campus Sankt Augustin, Sankt Augustin, Germany
+
+
+
 
