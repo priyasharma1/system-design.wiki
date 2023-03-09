@@ -1,4 +1,4 @@
-### [ApacheCon](http://www.apachecon.com/) now Community Over Code
+### [ApacheCon](http://www.apachecon.com/) now [Community Over Code](https://communityovercode.org/)
 > The Official Global Conference Series of The Apache Software Foundation.
 
 Date: October 7-10, 2023
