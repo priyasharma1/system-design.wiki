@@ -42,9 +42,18 @@ Venue: NIMHANS Convention Center, Bengaluru
 ### [Free and Open Source Software Conference](https://10times.com/froscon)
 > Every year in August the computer science department of the University of Applied Sciences Bonn-Rhein-Sieg, supported by FrOSCon e.V., will organize an exciting program with talks and workshops for visitors of all ages.: 
 
-Date : 05 - 06 Aug 2023
+Date: 05 - 06 Aug 2023
 
-Venue : Bonn-Rhein-Sieg University of Applied Sciences / Campus Sankt Augustin, Sankt Augustin, Germany
+Venue: Bonn-Rhein-Sieg University of Applied Sciences / Campus Sankt Augustin, Sankt Augustin, Germany
+
+### Open Source Experience
+> supported by Systematic Paris Region, the Open Source Experience is the meeting place for the entire open source software industry, bringing together more than 4,500 professionals over two days!
+
+Date: 06 - 07 Dec 2023
+
+Venue: Palais des Congrès, [Paris](https://10times.com/paris-fr/tradeshows), [France](https://10times.com/france/tradeshows)
+
+
 
 
 
