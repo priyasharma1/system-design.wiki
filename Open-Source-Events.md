@@ -46,7 +46,7 @@ Date: 05 - 06 Aug 2023
 
 Venue: Bonn-Rhein-Sieg University of Applied Sciences / Campus Sankt Augustin, Sankt Augustin, Germany
 
-### Open Source Experience
+### [Open Source Experience](https://10times.com/e1z4-x7d3-r9dh)
 > supported by Systematic Paris Region, the Open Source Experience is the meeting place for the entire open source software industry, bringing together more than 4,500 professionals over two days!
 
 Date: 06 - 07 Dec 2023
