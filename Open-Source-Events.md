@@ -1,16 +1,12 @@
-### [ApacheCon](http://www.apachecon.com/) now [Community Over Code](https://communityovercode.org/)
-> The Official Global Conference Series of The Apache Software Foundation.
-
-Date: October 7-10, 2023
-Venue: Halifax, Nova Scotia
-
 ### [FOSDEM](https://fosdem.org/)
 > FOSDEM is a free event for software developers to meet, share ideas, and collaborate. Every year, thousands of developers of free and open-source software from all over the world gather at the event in Brussels. You don't need to register. Just turn up and join in!
 
-4-5 Feb 2023
+Date: 4-5 Feb 2023
+
 ### [FOSS Backstage](https://23.foss-backstage.de/)
 > March 13-14, 2023, live in Berlin & Online
-> two days of exciting talks, workshops, and panels with the most relevant experts from the Free and Open Source Software world
+> Two days of exciting talks, workshops, and panels with the most relevant experts from the Free and Open Source Software world
+
 ### [FOSSASIA](https://fossasia.org/)
 > Technologies and ICT FOSSASIA Organizing training programs and coding events for thousands of developers, engineers, and designers every year FOSSASIA
 > Developing Free and Open Source Software and Hardware and cooperating with the most forward-thinking Open Tech innovators and companies of the planet FOSSASIA.
@@ -36,28 +32,6 @@ Venue: VANCOUVER, CANADA
 
 Travel grants are available.
 
-
-### [Open Source India](https://www.opensourceindia.in/)
-> Open Source India (OSI) is an attempt by the team at Open Source For You magazine in partnership with India’s Open Source community and industry—to bring various stakeholders under one roof.
-
-Date: 12-13 October 2023
-
-Venue: NIMHANS Convention Center, Bengaluru
-
-### [Free and Open Source Software Conference](https://10times.com/froscon)
-> Every year in August the computer science department of the University of Applied Sciences Bonn-Rhein-Sieg, supported by FrOSCon e.V., will organize an exciting program with talks and workshops for visitors of all ages.: 
-
-Date: 05 - 06 Aug 2023
-
-Venue: Bonn-Rhein-Sieg University of Applied Sciences / Campus Sankt Augustin, Sankt Augustin, Germany
-
-### [Open Source Experience](https://10times.com/e1z4-x7d3-r9dh)
-> Supported by Systematic Paris Region, the Open Source Experience is the meeting place for the entire open source software industry, bringing together more than 4,500 professionals over two days!
-
-Date: 06 - 07 Dec 2023
-
-Venue: Palais des Congrès, [Paris](https://10times.com/paris-fr/tradeshows), [France](https://10times.com/france/tradeshows)
-
 ### [FOSS4G](https://2023.foss4g.org/)
 > Organized by [OSGeo](https://www.osgeo.org/) and with more than 15 years of experience, this international annual gathering of location enthusiasts is the largest global gathering for geospatial software.
 
@@ -66,6 +40,33 @@ Date: 26 June - 2 July 2023
 Venue: Innovation and Training Park (ITP) Ukë Bytyçi 20000 Prizren, Kosovo
 
 Travel and Visa grants are available. (https://2023.foss4g.org/blog/travel-and-studentship-grant)
+
+### [Free and Open Source Software Conference](https://10times.com/froscon)
+> Every year in August the computer science department of the University of Applied Sciences Bonn-Rhein-Sieg, supported by FrOSCon e.V., will organize an exciting program with talks and workshops for visitors of all ages.: 
+
+Date: 05 - 06 Aug 2023
+
+Venue: Bonn-Rhein-Sieg University of Applied Sciences / Campus Sankt Augustin, Sankt Augustin, Germany
+
+### [ApacheCon](http://www.apachecon.com/) now [Community Over Code](https://communityovercode.org/)
+> The Official Global Conference Series of The Apache Software Foundation.
+
+Date: October 7-10, 2023
+Venue: Halifax, Nova Scotia
+
+### [Open Source India](https://www.opensourceindia.in/)
+> Open Source India (OSI) is an attempt by the team at Open Source For You magazine in partnership with India’s Open Source community and industry—to bring various stakeholders under one roof.
+
+Date: 12-13 October 2023
+
+Venue: NIMHANS Convention Center, Bengaluru
+
+### [Open Source Experience](https://10times.com/e1z4-x7d3-r9dh)
+> Supported by Systematic Paris Region, the Open Source Experience is the meeting place for the entire open source software industry, bringing together more than 4,500 professionals over two days!
+
+Date: 06 - 07 Dec 2023
+
+Venue: Palais des Congrès, [Paris](https://10times.com/paris-fr/tradeshows), [France](https://10times.com/france/tradeshows)
 
 
 
