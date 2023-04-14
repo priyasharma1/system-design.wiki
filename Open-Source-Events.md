@@ -34,6 +34,8 @@ Date: MAY 10 – 12, 2023
 
 Venue: VANCOUVER, CANADA
 
+Travel grants are available.
+
 
 ### [Open Source India](https://www.opensourceindia.in/)
 > Open Source India (OSI) is an attempt by the team at Open Source For You magazine in partnership with India’s Open Source community and industry—to bring various stakeholders under one roof.
@@ -50,11 +52,20 @@ Date: 05 - 06 Aug 2023
 Venue: Bonn-Rhein-Sieg University of Applied Sciences / Campus Sankt Augustin, Sankt Augustin, Germany
 
 ### [Open Source Experience](https://10times.com/e1z4-x7d3-r9dh)
-> supported by Systematic Paris Region, the Open Source Experience is the meeting place for the entire open source software industry, bringing together more than 4,500 professionals over two days!
+> Supported by Systematic Paris Region, the Open Source Experience is the meeting place for the entire open source software industry, bringing together more than 4,500 professionals over two days!
 
 Date: 06 - 07 Dec 2023
 
 Venue: Palais des Congrès, [Paris](https://10times.com/paris-fr/tradeshows), [France](https://10times.com/france/tradeshows)
+
+### [FOSS4G](https://2023.foss4g.org/)
+> Organized by [OSGeo](https://www.osgeo.org/) and with more than 15 years of experience, this international annual gathering of location enthusiasts is the largest global gathering for geospatial software.
+
+Date: 26 June - 2 July 2023
+
+Venue: Innovation and Training Park (ITP) Ukë Bytyçi 20000 Prizren, Kosovo
+
+Travel and Visa grants are available. (https://2023.foss4g.org/blog/travel-and-studentship-grant)
 
 
 
