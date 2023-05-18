@@ -41,6 +41,13 @@ Venue: Innovation and Training Park (ITP) Ukë Bytyçi 20000 Prizren, Kosovo
 
 Travel and Visa grants are available. (https://2023.foss4g.org/blog/travel-and-studentship-grant)
 
+### [FOSSY 2023](https://2023.fossy.us/)
+> Software Freedom Conservancy is so proud to announce that we are hosting a community-oriented conference this coming summer. FOSSY (Free and Open Source Yearly) is focused on the creation and impact of free and open source software, uplifting contributors of all experiences.
+
+Date: July 13-16th 2023
+Venue: Portland, OR at the Oregon Convention Center!!
+
+
 ### [Free and Open Source Software Conference](https://10times.com/froscon)
 > Every year in August the computer science department of the University of Applied Sciences Bonn-Rhein-Sieg, supported by FrOSCon e.V., will organize an exciting program with talks and workshops for visitors of all ages.: 
 
