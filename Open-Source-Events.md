@@ -32,6 +32,12 @@ Venue: VANCOUVER, CANADA
 
 Travel grants are available.
 
+### [Open Source North](https://opensourcenorth.com/)
+> Since 2015, OSN has been bringing the open-source, enterprise community together to learn, share, and connect
+
+Date: Wednesday, May 24, 2023
+Venue: University of St. Thomas, Saint Paul, MN
+
 ### [FOSS4G](https://2023.foss4g.org/)
 > Organized by [OSGeo](https://www.osgeo.org/) and with more than 15 years of experience, this international annual gathering of location enthusiasts is the largest global gathering for geospatial software.
 
